@@ -4,11 +4,11 @@ Below are all the categories of web related tools and resources
 
 ## Design
 
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/Design/Design--Articles)
-- [Books](https://github.com/jdouitsis/fe_uni/wiki/Design/Design--Books)
-- [Videos](https://github.com/jdouitsis/fe_uni/wiki/Design/Design--Videos)
-- [Docs](https://github.com/jdouitsis/fe_uni/wiki/Design/Design--Docs)
-- [Tools](https://github.com/jdouitsis/fe_uni/wiki/Design/Design--Tools)
+- [Articles](https://github.com/jdouitsis/fe_uni/wiki/Design--Articles)
+- [Books](https://github.com/jdouitsis/fe_uni/wiki/Design--Books)
+- [Videos](https://github.com/jdouitsis/fe_uni/wiki/Design--Videos)
+- [Docs](https://github.com/jdouitsis/fe_uni/wiki/Design--Docs)
+- [Tools](https://github.com/jdouitsis/fe_uni/wiki/Design--Tools)
 
 ## Frontend
 
