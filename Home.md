@@ -2,6 +2,8 @@
 
 Below are all the categories of web related tools and resources
 
+[General](https://github.com/jdouitsis/fe_uni/wiki/General)
+
 ## Design
 
 - [Articles](https://github.com/jdouitsis/fe_uni/wiki/Design--Articles)
