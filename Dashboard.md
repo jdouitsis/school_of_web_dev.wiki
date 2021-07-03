@@ -13,10 +13,10 @@ Below are all the categories of web related tools and resources
 ## Frontend
 
 - [JavaScript](https://github.com/jdouitsis/fe_uni/wiki/JS--Dashboard)
-- WebPack
-- Babel
-- React
-- Vue
+- [WebPack](https://github.com/jdouitsis/fe_uni/wiki/WebPack--Dashboard)
+- [Babel](https://github.com/jdouitsis/fe_uni/wiki/Babel--Dashboard)
+- [React](https://github.com/jdouitsis/fe_uni/wiki/React--Dashboard)
+- [Vue](https://github.com/jdouitsis/fe_uni/wiki/Vue--Dashboard)
 
 ## Backend
 
