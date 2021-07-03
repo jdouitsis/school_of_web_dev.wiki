@@ -3,5 +3,5 @@
 This is where you can find links for frontend development
 
 # JavaScript
-- [Articles](/JavaScript---Articles)
+- [Articles](https://github.com/jdouitsis/fe_uni/wiki/JavaScript---Articles)
 
