@@ -4,5 +4,5 @@ This is where you can find links for frontend development
 
 ## JavaScript
 - [Articles](https://github.com/jdouitsis/fe_uni/wiki/JavaScript--Articles)
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/JavaScript--YouTube)
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/JavaScript--Tools)
+- [YouTube](https://github.com/jdouitsis/fe_uni/wiki/JavaScript--YouTube)
+- [Tools](https://github.com/jdouitsis/fe_uni/wiki/JavaScript--Tools)
