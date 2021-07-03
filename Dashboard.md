@@ -4,15 +4,15 @@ Below are all the categories of web related tools and resources
 
 ## Design
 
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/design_articles)
-- [Books](https://github.com/jdouitsis/fe_uni/wiki/design_books)
-- [Videos](https://github.com/jdouitsis/fe_uni/wiki/design_videos)
-- [Docs](https://github.com/jdouitsis/fe_uni/wiki/design_docs)
-- [Tools](https://github.com/jdouitsis/fe_uni/wiki/design_tools)
+- [Articles](https://github.com/jdouitsis/fe_uni/wiki/Design--Articles)
+- [Books](https://github.com/jdouitsis/fe_uni/wiki/Design--Books)
+- [Videos](https://github.com/jdouitsis/fe_uni/wiki/Design--Videos)
+- [Docs](https://github.com/jdouitsis/fe_uni/wiki/Design--Docs)
+- [Tools](https://github.com/jdouitsis/fe_uni/wiki/Design--Tools)
 
 ## Frontend
 
-- [JavaScript](https://github.com/jdouitsis/fe_uni/wiki/js_dashboard)
+- [JavaScript](https://github.com/jdouitsis/fe_uni/wiki/JS--Dashboard)
 - WebPack
 - Babel
 - React
@@ -20,24 +20,24 @@ Below are all the categories of web related tools and resources
 
 ## Backend
 
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/backend_articles)
-- [Books](https://github.com/jdouitsis/fe_uni/wiki/backend_books)
-- [Videos](https://github.com/jdouitsis/fe_uni/wiki/backend_videos)
-- [Docs](https://github.com/jdouitsis/fe_uni/wiki/backend_docs)
-- [Tools](https://github.com/jdouitsis/fe_uni/wiki/backend_tools)
+- [Articles](https://github.com/jdouitsis/fe_uni/wiki/Backend--Articles)
+- [Books](https://github.com/jdouitsis/fe_uni/wiki/Backend--Books)
+- [Videos](https://github.com/jdouitsis/fe_uni/wiki/Backend--Videos)
+- [Docs](https://github.com/jdouitsis/fe_uni/wiki/Backend--Docs)
+- [Tools](https://github.com/jdouitsis/fe_uni/wiki/Backend--Tools)
 
 ## Architecture
 
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/architecture_articles)
-- [Books](https://github.com/jdouitsis/fe_uni/wiki/architecture_books)
-- [Videos](https://github.com/jdouitsis/fe_uni/wiki/architecture_videos)
-- [Docs](https://github.com/jdouitsis/fe_uni/wiki/architecture_docs)
-- [Tools](https://github.com/jdouitsis/fe_uni/wiki/architecture_tools)
+- [Articles](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Articles)
+- [Books](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Books)
+- [Videos](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Videos)
+- [Docs](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Docs)
+- [Tools](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Tools)
 
 ## Machine Learning
 
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/ml_articles)
-- [Books](https://github.com/jdouitsis/fe_uni/wiki/ml_books)
-- [Videos](https://github.com/jdouitsis/fe_uni/wiki/ml_videos)
-- [Docs](https://github.com/jdouitsis/fe_uni/wiki/ml_docs)
-- [Tools](https://github.com/jdouitsis/fe_uni/wiki/ml_tools)
+- [Articles](https://github.com/jdouitsis/fe_uni/wiki/ML--Articles)
+- [Books](https://github.com/jdouitsis/fe_uni/wiki/ML--Books)
+- [Videos](https://github.com/jdouitsis/fe_uni/wiki/ML--Videos)
+- [Docs](https://github.com/jdouitsis/fe_uni/wiki/ML--Docs)
+- [Tools](https://github.com/jdouitsis/fe_uni/wiki/ML--Tools)
