@@ -13,10 +13,10 @@ Below are all the categories of web related tools and resources
 ## Frontend
 
 - [JavaScript](https://github.com/jdouitsis/fe_uni/wiki/JS--Dashboard)
-- [WebPack](https://github.com/jdouitsis/fe_uni/wiki/WebPack--Dashboard)
-- [Babel](https://github.com/jdouitsis/fe_uni/wiki/Babel--Dashboard)
 - [React](https://github.com/jdouitsis/fe_uni/wiki/React--Dashboard)
 - [Vue](https://github.com/jdouitsis/fe_uni/wiki/Vue--Dashboard)
+- [WebPack](https://github.com/jdouitsis/fe_uni/wiki/WebPack--Dashboard)
+- [Babel](https://github.com/jdouitsis/fe_uni/wiki/Babel--Dashboard)
 
 ## Backend
 
@@ -33,11 +33,3 @@ Below are all the categories of web related tools and resources
 - [Videos](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Videos)
 - [Docs](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Docs)
 - [Tools](https://github.com/jdouitsis/fe_uni/wiki/Architecture--Tools)
-
-## Machine Learning
-
-- [Articles](https://github.com/jdouitsis/fe_uni/wiki/ML--Articles)
-- [Books](https://github.com/jdouitsis/fe_uni/wiki/ML--Books)
-- [Videos](https://github.com/jdouitsis/fe_uni/wiki/ML--Videos)
-- [Docs](https://github.com/jdouitsis/fe_uni/wiki/ML--Docs)
-- [Tools](https://github.com/jdouitsis/fe_uni/wiki/ML--Tools)
