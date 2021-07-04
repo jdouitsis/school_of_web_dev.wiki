@@ -8,6 +8,6 @@ Joel Spolsky
 
 ![My Diagram](/Spec.drawio)
 
-![My Diagram2](https://github.com/jdouitsis/fe_uni/wiki//Spec.drawio)
+![My Diagram2](https://github.com/jdouitsis/fe_uni/wiki/Spec.drawio)
 
 [Articles](/Backend/Backend--Articles.md)
