@@ -1,3 +1,5 @@
+# Design
+
 [Unsplashed - Image picker](https://unsplash.com/)
 
 [Color Picker](https://coolors.co/)
@@ -17,3 +19,9 @@
 [Best UI/UX Design Resources in one place](http://okmonk.com)
 
 [Daily Design Inspiration for Creatives](https://theinspirationgrid.com/)
+
+[AI powered Color Pallet Tool](http://Colormind.io)
+
+# Specifications
+
+[Specification Template](https://docs.google.com/document/d/1NsnfjUYZ75ih8HO688hrwHyOiKcog8wkH0zUvtKPNqI/edit)
