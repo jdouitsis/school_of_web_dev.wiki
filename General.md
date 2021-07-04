@@ -6,6 +6,6 @@ Joel Spolsky
 - [Absolute Min About Unicode](https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/)
 - [The Development Abstraction Layer](https://www.joelonsoftware.com/2006/04/11/the-development-abstraction-layer-2/)
 
-![My Diagram](/Spec.svg)
+![I'm a relative reference to a repository file](../school_of_web_dev.wiki/spec_files/Spec.svg)
 
 [Articles](/Backend/Backend--Articles.md)
