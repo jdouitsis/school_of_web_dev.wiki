@@ -28,4 +28,4 @@
 
 [Joel Spolsky - Example Spec](https://www.joelonsoftware.com/whattimeisit/)
 
-[Coil Labs Markdown Spec Template](https://github.com/jdouitsis/fe_uni/wiki/Spec--Template)
+[Coil Labs Markdown Spec Template](https://github.com/jdouitsis/fe_uni/wiki/Spec-Template)
