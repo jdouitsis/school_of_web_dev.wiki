@@ -25,3 +25,7 @@
 # Specifications
 
 [Specification Template](https://docs.google.com/document/d/1NsnfjUYZ75ih8HO688hrwHyOiKcog8wkH0zUvtKPNqI/edit)
+
+[Joel Spolsky - Example Spec](https://www.joelonsoftware.com/whattimeisit/)
+
+[Coil Labs Markdown Spec Template](https://github.com/jdouitsis/fe_uni/wiki/Spec--Template)
