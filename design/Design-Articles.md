@@ -24,4 +24,9 @@ Specifications
   - [Part 3: But… How?](https://www.joelonsoftware.com/2000/10/04/painless-functional-specifications-part-3-but-how/)
   - [Part 4: Tips](https://www.joelonsoftware.com/2000/10/15/painless-functional-specifications-part-4-tips/)
 
-- [Joel UI Design - Chapter 9](https://www.joelonsoftware.com/category/uibook/)
+- [The Process of Designing a Product](https://www.joelonsoftware.com/2000/05/09/the-process-of-designing-a-product/)
+
+- [Functional Specifications - Your Complete Guide](https://www.justinmind.com/blog/functional-specification-documentation-quick-guide-to-making-your-own/)
+
+- [10 Tips to Write Killer Functional Specifications](https://blog.amplexor.com/10-tips-write-killer-website-functional-specifications)
+- [Functional Specification](https://searchsoftwarequality.techtarget.com/definition/functional-specification)
